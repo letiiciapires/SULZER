@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirecionando…</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script>
+    // lista dos Forms (cole aqui as URLs dos seus Forms - Tear Mackie)
+    const forms = [
+      "https://forms.office.com/Pages/ResponsePage.aspx?id=kJ0bxo_AqkSFkdFbXwQlsyzeVB_z0gpEryUVrHjlvSpUMkxBS1hRWTJKMlg3VDQ5UkJQNUVDVjVNWS4u",
+      "https://forms.office.com/Pages/ResponsePage.aspx?id=kJ0bxo_AqkSFkdFbXwQlsyzeVB_z0gpEryUVrHjlvSpUMFVPWUU5NTA0NVE5NzhWWjhISzVCOVcyQy4u",
+      "https://forms.office.com/Pages/ResponsePage.aspx?id=kJ0bxo_AqkSFkdFbXwQlsyzeVB_z0gpEryUVrHjlvSpURFRWS05HOTVaWjhBMURVT0IyRkpYOUZLMi4u",
+      "https://forms.office.com/Pages/ResponsePage.aspx?id=kJ0bxo_AqkSFkdFbXwQlsyzeVB_z0gpEryUVrHjlvSpUNzFKQzFPUDhQQUZBOENJS0hCTUJNRE1NOS4u"
+    ];
+
+    // Escolha aleatória:
+    const choice = forms[Math.floor(Math.random() * forms.length)];
+
+    // Opcional: ciclo por dispositivo (evita repetir no mesmo aparelho)
+    // let last = localStorage.getItem('lastIndex') ? parseInt(localStorage.getItem('lastIndex')) : -1;
+    // let next = (last + 1) % forms.length;
+    // localStorage.setItem('lastIndex', next);
+    // const choice = forms[next];
+
+    // Redireciona
+    window.location.replace(choice);
+  </script>
+</head>
+<body>
+  <p>Redirecionando... <a id="link" href="#">Clique aqui se não redirecionar</a></p>
+  <script>document.getElementById('link').href = choice;</script>
+</body>
+</html>
